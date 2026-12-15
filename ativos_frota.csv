@@ -1,0 +1,23 @@
+placa,tipo_frota,modelo,ano_fabricacao,unidade,operacao,hodometro_atual,km_mes_medio,receita_hora,valor_ativo,status_ativo,km_proxima_preventiva,km_restante_preventiva
+ABC-4E21,Cavalo 6x2,Volvo FH 540,2022,Matriz Curitiba,Rodoviário Longo,319200,11800,210,780000,Ativo,320000,800
+RMC-8H19,Cavalo 6x2,Scania R 450,2021,Matriz Curitiba,Rodoviário Longo,419350,11200,205,720000,Ativo,420000,650
+PRX-2J04,Cavalo 6x2,Volvo FH 460,2023,Matriz Curitiba,Rodoviário Longo,198200,12400,215,840000,Ativo,200000,1800
+CWB-7K33,Cavalo 6x2,DAF XF 530,2022,Filial Londrina,Rodoviário Longo,289500,11500,200,760000,Ativo,300000,10500
+SJP-5M12,Cavalo 6x2,Scania R 500,2020,Matriz Curitiba,Rodoviário Longo,512300,10600,195,650000,Em Manutenção,520000,7700
+PGR-9N40,Cavalo 6x2,Mercedes Actros 2651,2021,Filial Ponta Grossa,Rodoviário Longo,387100,10900,198,710000,Ativo,400000,12900
+LND-3P88,Cavalo 6x2,Volvo FH 540,2023,Filial Londrina,Rodoviário Longo,174600,12100,215,850000,Ativo,180000,5400
+ARA-6Q15,Cavalo 6x2,Scania R 450,2022,Matriz Curitiba,Rodoviário Longo,299400,11400,205,750000,Ativo,300000,600
+CTB-1A90,Cavalo 4x2,Volvo FH 460,2023,Matriz Curitiba,Transferência Sul,164200,9800,175,690000,Ativo,180000,15800
+CTB-2B74,Cavalo 4x2,Scania G 410,2021,Matriz Curitiba,Transferência Sul,342800,9400,170,610000,Ativo,360000,17200
+SJP-4C62,Cavalo 4x2,Mercedes Actros 2045,2022,Filial Joinville,Transferência Sul,259150,9600,172,640000,Ativo,260000,850
+JVL-8D11,Cavalo 4x2,Volvo FM 380,2020,Filial Joinville,Transferência Sul,436100,8900,165,560000,Ativo,440000,3900
+PGR-3F55,Cavalo 4x2,DAF CF 410,2022,Filial Ponta Grossa,Transferência Sul,261400,9500,170,630000,Ativo,280000,18600
+LND-9G28,Cavalo 4x2,Scania G 410,2023,Filial Londrina,Transferência Sul,149300,10100,178,700000,Ativo,160000,10700
+CAR-1021,Carreta Sider,Randon 3 Eixos,2022,Matriz Curitiba,Implemento,290000,9200,95,240000,Ativo,300000,10000
+CAR-1044,Carreta Baú,Facchini 3 Eixos,2021,Matriz Curitiba,Implemento,355000,8800,90,220000,Ativo,360000,5000
+CAR-1089,Carreta Sider,Randon 3 Eixos,2023,Filial Londrina,Implemento,172000,9500,95,260000,Ativo,180000,8000
+CAR-1102,Carreta Graneleira,Librelato 3 Eixos,2020,Filial Ponta Grossa,Implemento,412000,8400,88,210000,Ativo,420000,8000
+VUC-2101,VUC / Toco,VW Delivery 11.180,2022,Matriz Curitiba,Distribuição RMC,139300,4800,125,360000,Ativo,140000,700
+VUC-2108,VUC / Toco,Mercedes Accelo 1016,2021,Matriz Curitiba,Distribuição RMC,184900,4500,120,330000,Ativo,200000,15100
+VUC-2115,VUC / Toco,Iveco Daily 70-170,2023,Filial Joinville,Distribuição SC,92300,5100,130,380000,Ativo,100000,7700
+VUC-2122,VUC / Toco,VW Delivery 11.180,2020,Filial Londrina,Distribuição Norte,231700,4300,118,295000,Em Manutenção,240000,8300
