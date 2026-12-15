@@ -47,6 +47,8 @@ header[data-testid="stHeader"] {
 section[data-testid="stSidebar"] {
     background-color: #ffffff;
     border-right: 1px solid #e2e8f0;
+    min-width: 220px !important;
+    max-width: 235px !important;
 }
 
 section[data-testid="stSidebar"] .block-container {
@@ -208,7 +210,7 @@ div[data-testid="stSidebar"] div[role="radiogroup"] label[data-checked="true"] {
 }
 
 .page-title {
-    font-size: 24px;
+    font-size: clamp(19px, 2vw, 24px);
     font-weight: 700;
     color: #0f172a;
     letter-spacing: -0.025em;
@@ -254,59 +256,56 @@ div[data-testid="stSidebar"] div[role="radiogroup"] label[data-checked="true"] {
     background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 14px;
-    padding: 16px 18px;
+    padding: 14px 16px;
     box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
     height: 100%;
+    overflow: hidden;
 }
 
 .kpi-top {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 6px;
     margin-bottom: 10px;
+    flex-wrap: wrap;
 }
 
 .kpi-label {
-    font-size: 12px;
+    font-size: 11.5px;
     font-weight: 500;
     color: #64748b;
+    line-height: 1.2;
+}
+
+.kpi-pill-pos, .kpi-pill-warn, .kpi-pill-danger, .kpi-pill-neutral {
+    font-size: 10.5px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 999px;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .kpi-pill-pos {
-    font-size: 11px;
-    font-weight: 600;
-    padding: 2px 8px;
-    border-radius: 999px;
     background: #ecfdf5;
     color: #047857;
     border: 1px solid #a7f3d0;
 }
 
 .kpi-pill-warn {
-    font-size: 11px;
-    font-weight: 600;
-    padding: 2px 8px;
-    border-radius: 999px;
     background: #fffbeb;
     color: #b45309;
     border: 1px solid #fde68a;
 }
 
 .kpi-pill-danger {
-    font-size: 11px;
-    font-weight: 600;
-    padding: 2px 8px;
-    border-radius: 999px;
     background: #fef2f2;
     color: #b91c1c;
     border: 1px solid #fecaca;
 }
 
 .kpi-pill-neutral {
-    font-size: 11px;
-    font-weight: 600;
-    padding: 2px 8px;
-    border-radius: 999px;
     background: #f1f5f9;
     color: #475569;
     border: 1px solid #e2e8f0;
@@ -316,15 +315,22 @@ div[data-testid="stSidebar"] div[role="radiogroup"] label[data-checked="true"] {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    gap: 10px;
+    gap: 8px;
+}
+
+.kpi-main svg {
+    max-width: 68px;
+    height: auto;
+    flex-shrink: 0;
 }
 
 .kpi-value {
-    font-size: 25px;
+    font-size: clamp(18px, 1.8vw, 24px);
     font-weight: 700;
     color: #0f172a;
     letter-spacing: -0.03em;
     line-height: 1.1;
+    white-space: nowrap;
 }
 
 .kpi-sub {
@@ -415,6 +421,29 @@ div.stButton > button:hover {
     border-color: #0f172a;
     background-color: #0f172a;
     color: #ffffff;
+}
+
+@media (max-width: 1200px) {
+    .block-container {
+        padding-left: 1.1rem !important;
+        padding-right: 1.1rem !important;
+        padding-top: 1rem !important;
+    }
+    .hero-cover {
+        padding: 18px 20px;
+    }
+    .hero-title {
+        font-size: 21px;
+    }
+    .hero-art {
+        display: none;
+    }
+    .kpi-card {
+        padding: 12px 13px;
+    }
+    .kpi-main svg {
+        display: none;
+    }
 }
 </style>""",
     unsafe_allow_html=True,
